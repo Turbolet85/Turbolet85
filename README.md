@@ -11,3 +11,7 @@ Rust systems developer building developer tooling, static analysis, and memory-s
 ### Focus
 
 Rust (AST/compiler tooling, concurrency, OS process isolation, UI/rendering systems), Linux/POSIX internals, reproducible benchmarking, and software supply-chain security (SLSA attestations, OIDC Trusted Publishing).
+
+### Links
+
+- [X / Twitter (@turbolet)](https://x.com/turbolet)
