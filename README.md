@@ -14,4 +14,4 @@ Rust (AST/compiler tooling, concurrency, OS process isolation, UI/rendering syst
 
 ### Links
 
-- [X / Twitter (@turbolet)](https://x.com/turbolet) · [Threads (@antonsoldatov)](https://www.threads.com/@antonsoldatov)
+- [LinkedIn](https://www.linkedin.com/in/soldatov85/) · [X / Twitter (@turbolet)](https://x.com/turbolet) · [Threads (@antonsoldatov)](https://www.threads.com/@antonsoldatov)
